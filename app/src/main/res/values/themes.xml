@@ -1,0 +1,67 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.ScientificCalculator" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF9500</item>
+        <item name="android:windowBackground">#1C1C1E</item>
+        <item name="android:statusBarColor">#1C1C1E</item>
+    </style>
+
+    <!-- Number buttons (dark gray, white text) -->
+    <style name="NumberBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">68dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">4dp</item>
+        <item name="android:backgroundTint">#2C2C2E</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">34dp</item>
+    </style>
+
+    <!-- Wide 0 button -->
+    <style name="NumberBtnWide" parent="NumberBtn">
+        <item name="android:layout_weight">2</item>
+    </style>
+
+    <!-- Orange operator buttons (÷ × − + %) -->
+    <style name="OperatorBtn" parent="NumberBtn">
+        <item name="android:backgroundTint">#FF9500</item>
+    </style>
+
+    <!-- Dark gray function buttons (AC, +/−, SCI) -->
+    <style name="FuncBtn" parent="NumberBtn">
+        <item name="android:backgroundTint">#3A3A3C</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <!-- Green equals button -->
+    <style name="EqualsBtn" parent="NumberBtn">
+        <item name="android:backgroundTint">#30D158</item>
+    </style>
+
+    <!-- Blue scientific buttons (sin, cos, log...) -->
+    <style name="SciBtn">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_margin">3dp</item>
+        <item name="android:backgroundTint">#0A84FF</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">26dp</item>
+    </style>
+
+    <!-- Purple hyperbolic buttons (sinh, cosh...) -->
+    <style name="HyperBtn" parent="SciBtn">
+        <item name="android:backgroundTint">#BF5AF2</item>
+    </style>
+
+    <!-- Teal special buttons (nPr, nCr, n!, matrix) -->
+    <style name="SpecialBtn" parent="SciBtn">
+        <item name="android:backgroundTint">#32D2AE</item>
+        <item name="android:textColor">#000000</item>
+    </style>
+
+</resources>
